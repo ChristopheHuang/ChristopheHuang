@@ -51,14 +51,6 @@ Playable in your browser, no install:
 - **[Z Club](https://christophehuang.github.io/zclub-web-demo)** — esports-club idle / management sim built in Unity (EN / 中文). [▶ Play](https://christophehuang.github.io/zclub-web-demo)
 - **[ZTD](https://christophehuang.github.io/ztd-web-demo/)** — maze-escape prototype, playable WebGL build. [▶ Play](https://christophehuang.github.io/ztd-web-demo/)
 
-## 🧭 What I work on
-
-- **Full-stack** — TypeScript / JavaScript web apps, admin portals, REST APIs, bots and automation
-- **Gameplay & systems** — idle/management loops, economy balancing, save systems, WebGL shipping
-- **Game AI** — GOAP, behavior trees, pathfinding (A*), RTS unit logic
-- **Animation & rendering** — IK, skeletal animation, shaders, OpenGL / Vulkan exploration
-- **Tools** — native utilities and AI-assisted production pipelines
-
 ## 🐍 My contributions, eaten by a snake
 
 <div align="center">
