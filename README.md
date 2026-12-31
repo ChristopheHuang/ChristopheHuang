@@ -1,20 +1,15 @@
 <div align="center">
 
-# Christophe Huang
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,8,12&height=200&section=header&text=Christophe%20Huang&fontSize=52&fontAlignY=36&desc=Game%20Developer%20%C2%B7%20Paris%2C%20France&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="Christophe Huang — Game Developer" />
 
-**Game Developer — Unity · Unreal Engine · C++ / C#**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=I+build+playable+games;Unity+%2B+Unreal+Engine;Game+AI+%C2%B7+Animation+%C2%B7+Rendering;I+ship+games+to+the+browser;Yes%2C+the+avatar+is+my+cat" alt="Typing animation" />
 
-Paris, France · ISART Digital (Game Programming, class of 2027)
+**ISART Digital — Game Programming, class of 2027**
 
 I build playable games end to end — gameplay systems, game AI,
 animation and rendering — and ship them to the browser.
 
-[![Unity](https://img.shields.io/badge/Unity-100000?style=flat&logo=unity&logoColor=white)](https://unity.com)
-[![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat&logo=unrealengine&logoColor=white)](https://www.unrealengine.com)
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org)
-[![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
-[![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat&logo=opengl&logoColor=white)](https://www.opengl.org)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)](https://www.rust-lang.org)
+<img src="https://skillicons.dev/icons?i=unity,unreal,cpp,cs,rust,git,github,vscode&perline=8" alt="Unity, Unreal Engine, C++, C#, Rust, Git, GitHub, VS Code" />
 
 </div>
 
@@ -46,11 +41,27 @@ animation and rendering — and ship them to the browser.
 - **Animation & rendering** — IK, skeletal animation, shaders, OpenGL / Vulkan exploration
 - **Tools** — small native utilities (e.g. a Rust Markdown reader) and AI-assisted production pipelines
 
+## 🐍 My contributions, eaten by a snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChristopheHuang/ChristopheHuang/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChristopheHuang/ChristopheHuang/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ChristopheHuang/ChristopheHuang/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
 ## 📫 Contact
 
 - Email: christophe.huang.pro@gmail.com
 - Location: Paris, France
 
 <div align="center">
+
 <sub>Yes, the avatar is my cat. 🐱</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,8,12&height=110&section=footer" width="100%" alt="" />
+
 </div>
