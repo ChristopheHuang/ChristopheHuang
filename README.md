@@ -15,7 +15,27 @@ animation and rendering — and ship them to the browser.
 
 ---
 
+## 🤝 Open to collaboration
+
+**I'm open to collaborating on games** — with artists, designers, programmers and indie teams.
+Game jams, prototypes, freelance gameplay programming, or a longer-term indie project:
+if you're building something fun, I'd love to hear about it.
+
+Especially interested in: idle / management games, WebGL games that run anywhere,
+game AI, and tools that make small teams faster.
+
+📬 **christophe.huang.pro@gmail.com** — tell me what you're making!
+
 ## 🎮 Playable in your browser
+
+<div align="center">
+
+<a href="https://christophehuang.github.io/zclub-web-demo"><img src="assets/zclub.jpg" width="100%" alt="Z Club gameplay — click to play" /></a>
+<a href="https://christophehuang.github.io/ztd-web-demo/"><img src="assets/ztd.jpg" width="49%" alt="ZTD gameplay — click to play" /></a>
+
+<sub>👆 Real screenshots from my demos — click any image to play in your browser.</sub>
+
+</div>
 
 | Project | What it is | Play |
 |---|---|---|
