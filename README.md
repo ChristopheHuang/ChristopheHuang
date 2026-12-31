@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,8,12&height=200&section=header&text=Christophe%20Huang&fontSize=52&fontAlignY=36&desc=Game%20Developer%20%C2%B7%20Paris%2C%20France&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="Christophe Huang — Game Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,5,8,12&height=200&section=header&text=Christophe%20Huang&fontSize=52&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Paris%2C%20France&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="Christophe Huang — Full-Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=I+build+playable+games;Unity+%2B+Unreal+Engine;Game+AI+%C2%B7+Animation+%C2%B7+Rendering;I+ship+games+to+the+browser;Yes%2C+the+avatar+is+my+cat" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;TypeScript+%C2%B7+JavaScript+%C2%B7+APIs+%26+automation;Also+a+game+developer+at+heart;Unity+%2B+Unreal+Engine;Yes%2C+the+avatar+is+my+cat" alt="Typing animation" />
 
-**ISART Digital — Game Programming, class of 2027**
+**Full-stack developer · ISART Digital (Game Programming, class of 2027)**
 
-I build playable games end to end — gameplay systems, game AI,
-animation and rendering — and ship them to the browser.
+I'm a full-stack developer based in Paris. I build web applications,
+internal tools, APIs and automation — from the database and backend
+logic to the interface people actually use.
 
-<img src="https://skillicons.dev/icons?i=unity,unreal,cpp,cs,rust,git,github,vscode&perline=8" alt="Unity, Unreal Engine, C++, C#, Rust, Git, GitHub, VS Code" />
+And yes, I also love making games: gameplay systems, game AI and
+shipping playable builds to the browser.
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,cs,cpp,rust,unity,unreal,git,github,vscode&perline=12" alt="TypeScript, JavaScript, HTML, CSS, C#, C++, Rust, Unity, Unreal Engine, Git, GitHub, VS Code" />
 
 </div>
 
@@ -17,33 +21,19 @@ animation and rendering — and ship them to the browser.
 
 ## 🤝 Open to collaboration
 
-**I'm open to collaborating on games** — with artists, designers, programmers and indie teams.
-Game jams, prototypes, freelance gameplay programming, or a longer-term indie project:
-if you're building something fun, I'd love to hear about it.
-
-Especially interested in: idle / management games, WebGL games that run anywhere,
-game AI, and tools that make small teams faster.
+**I'm open to collaborating** — on web apps, internal tools, automation,
+and game projects. Freelance work, prototypes, game jams, or a longer-term
+product: if you're building something, I'd love to hear about it.
 
 📬 **christophe.huang.pro@gmail.com** — tell me what you're making!
 
-## 🎮 Playable in your browser
+## 💻 Full-stack work
 
-<div align="center">
-
-<a href="https://christophehuang.github.io/zclub-web-demo"><img src="assets/zclub.jpg" width="100%" alt="Z Club gameplay — click to play" /></a>
-<a href="https://christophehuang.github.io/ztd-web-demo/"><img src="assets/ztd.jpg" width="49%" alt="ZTD gameplay — click to play" /></a>
-
-<sub>👆 Real screenshots from my demos — click any image to play in your browser.</sub>
-
-</div>
-
-| Project | What it is | Play |
-|---|---|---|
-| **Z Club** | Portrait esports-club idle / management sim built in Unity — recruit players, run matches, grow the club. EN / 中文. | [▶ Play](https://christophehuang.github.io/zclub-web-demo) |
-| **GanbibiShop** | Cozy dessert-shop management game with chibi clay-style art, orders and research progression. | [▶ Play](https://christophehuang.github.io/ganbibishop-web-demo/) |
-| **ZTD** | Maze-escape prototype, playable WebGL build. | [▶ Play](https://christophehuang.github.io/ztd-web-demo/) |
-
-> Source for the shipped games lives in private repositories; the public repos above host the playable WebGL builds.
+- **Admin portals & public APIs** — a TypeScript course-program registry with a staff admin portal and a public read-only API, documented and deployed for real users.
+- **AI messaging bots** — a WhatsApp prospection bot on the official WhatsApp Cloud API, with conversational AI, anti-ban safeguards and a campaign management interface.
+- **API automation** — integrations that create and sync tasks automatically (e.g. Wrike), plus SMS/messaging tooling.
+- **Native tools** — small, fast utilities, such as a Rust Markdown reader with a file tree, tabs and instant preview.
+- **Websites & hosting** — personal and client sites, from static pages to hosted WebGL builds that run anywhere.
 
 ## 🛠️ Selected technical work
 
@@ -54,12 +44,20 @@ game AI, and tools that make small teams faster.
 - **[AnimationBind](https://github.com/ChristopheHuang/AnimationBind)** — Skeletal-mesh animation programming in C++: loading, skinning and playback.
 - **[GolemEngine](https://github.com/GolemEngine/GolemEngine)** — Team-built OpenGL game engine.
 
+## 🎮 And yes, I make games
+
+Playable in your browser, no install:
+
+- **[Z Club](https://christophehuang.github.io/zclub-web-demo)** — esports-club idle / management sim built in Unity (EN / 中文). [▶ Play](https://christophehuang.github.io/zclub-web-demo)
+- **[ZTD](https://christophehuang.github.io/ztd-web-demo/)** — maze-escape prototype, playable WebGL build. [▶ Play](https://christophehuang.github.io/ztd-web-demo/)
+
 ## 🧭 What I work on
 
+- **Full-stack** — TypeScript / JavaScript web apps, admin portals, REST APIs, bots and automation
 - **Gameplay & systems** — idle/management loops, economy balancing, save systems, WebGL shipping
 - **Game AI** — GOAP, behavior trees, pathfinding (A*), RTS unit logic
 - **Animation & rendering** — IK, skeletal animation, shaders, OpenGL / Vulkan exploration
-- **Tools** — small native utilities (e.g. a Rust Markdown reader) and AI-assisted production pipelines
+- **Tools** — native utilities and AI-assisted production pipelines
 
 ## 🐍 My contributions, eaten by a snake
 
